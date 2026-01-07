@@ -1,0 +1,28 @@
+{
+  "name": "fabric-client-sdk-demo",
+  "version": "1.0.0",
+  "description": "Hyperledger Fabric Client SDK Node.js implementation with comprehensive features",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index-network.js",
+    "start:legacy": "node index.js",
+    "quick-start": "node quick-start.js",
+    "test": "echo \"请先配置 Fabric 网络后运行测试\" && exit 1"
+  },
+  "dependencies": {
+    "fabric-network": "^2.2.20",
+    "fabric-ca-client": "^2.2.20",
+    "winston": "^3.3.3",
+    "log4js": "^6.3.0"
+  },
+  "overrides": {
+    "jsrsasign": "^11.1.0"
+  },
+  "keywords": [
+    "hyperledger",
+    "fabric",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "Apache-2.0"
+}

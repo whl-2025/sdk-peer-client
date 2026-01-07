@@ -1,0 +1,7 @@
+node_modules/
+hfc-key-store/
+hfc-key-store-pkcs11/
+*.log
+.env
+crypto-config/
+channel-artifacts/

@@ -1,0 +1,5 @@
+docker: 'docker network prune' accepts no arguments
+
+Usage:  docker network prune [OPTIONS]
+
+Run 'docker network prune --help' for more information

@@ -1,0 +1,26 @@
+{
+  "channelName": "mychannel",
+  "chaincodeName": "mycc",
+  "chaincodeVersion": "v1",
+  "chaincodePath": "github.com/chaincode/example",
+  "orderer": {
+    "url": "grpcs://localhost:7050",
+    "tlsCert": "./crypto-config/ordererOrganizations/example.com/orderers/orderer.example.com/tls/ca.crt"
+  },
+  "peer": {
+    "url": "grpcs://localhost:7051",
+    "eventUrl": "grpcs://localhost:7053",
+    "tlsCert": "./crypto-config/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt"
+  },
+  "ca": {
+    "url": "https://localhost:7054",
+    "name": "ca-org1"
+  },
+  "admin": {
+    "enrollmentID": "admin",
+    "enrollmentSecret": "adminpw"
+  },
+  "mspId": "Org1MSP",
+  "keyValueStore": "./hfc-key-store",
+  "cryptoSuite": "SW"
+}
